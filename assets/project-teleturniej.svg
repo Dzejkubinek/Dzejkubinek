@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180">
+  <style>
+    text { font-family: 'Helvetica Neue', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .h { font-size: 16px; font-weight: 500; letter-spacing: 4px; }
+    .t { font-size: 34px; font-weight: 400; letter-spacing: -0.3px; }
+    .p { font-size: 22px; font-weight: 400; }
+    .fade { animation: fade 1.4s ease .2s both; }
+    @keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+  </style>
+
+  <rect width="1200" height="180" rx="18" fill="#0a0a0a"/>
+  <rect x="0.5" y="0.5" width="1199" height="179" rx="18" fill="none" stroke="#1f1f1f"/>
+
+  <g class="fade">
+    <text x="64" y="64" class="h" fill="#5e5e5e">PROJECT</text>
+    <text x="1136" y="64" class="h" fill="#5e5e5e" text-anchor="end">NODE.JS  ·  SOCKET.IO  ·  OBS</text>
+    <text x="64" y="112" class="t" fill="#ededed">Teleturniej Overlay <tspan fill="#c9a96e">→</tspan></text>
+    <text x="64" y="148" class="p" fill="#8c8c8c">Game show overlay system for OBS Studio: quiz, grid and Family Feud style rounds.</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <style>
+    text { font-family: 'Helvetica Neue', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .h  { font-size: 16px; font-weight: 500; letter-spacing: 4px; }
+    .q  { font-size: 40px; font-weight: 300; letter-spacing: -0.5px; }
+    .p  { font-size: 23px; font-weight: 400; }
+    .fade { animation: fade 1.4s ease both; }
+    .d1 { animation-delay: .2s } .d2 { animation-delay: .6s }
+    @keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+  </style>
+
+  <rect width="1200" height="360" rx="18" fill="#0a0a0a"/>
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="18" fill="none" stroke="#1f1f1f"/>
+
+  <text x="64" y="72" class="h" fill="#5e5e5e">VIBE CODING</text>
+
+  <g class="fade d1">
+    <rect x="64" y="102" width="2" height="50" fill="#c9a96e"/>
+    <text x="90" y="142" class="q" fill="#ededed">Tokens are meant to be burned.</text>
+  </g>
+
+  <g class="fade d2">
+    <text x="64" y="214" class="p" fill="#8c8c8c">Most of my code is written together with AI. I decide what gets built</text>
+    <text x="64" y="250" class="p" fill="#8c8c8c">and how it should look and feel, the model writes it, and I make sure it works.</text>
+    <text x="64" y="286" class="p" fill="#8c8c8c">Not a hardcore programmer, and not pretending to be one.</text>
+  </g>
+</svg>
