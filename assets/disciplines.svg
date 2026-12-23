@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="604" viewBox="0 0 1200 604">
+  
+  <style>
+    text { font-family: 'Helvetica Neue', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .lbl { font-size: 16px; font-weight: 500; letter-spacing: 4px; }
+    .cap { font-size: 13px; font-weight: 500; letter-spacing: 3px; }
+    .up   { animation: up 1.1s cubic-bezier(.16,1,.3,1) both; }
+    .fade { animation: fade 1.3s ease both; }
+    @keyframes up   { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+    @keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+    
+  </style>
+  <rect width="1200" height="604" rx="18" fill="#0a0a0a"/>
+  <rect x="0.5" y="0.5" width="1199" height="603" rx="18" fill="none" stroke="#1f1f1f"/>
+  <g class="fade"><text x="64" y="70" class="lbl" fill="#5e5e5e" text-anchor="start">DISCIPLINES</text></g>
+  <g class="up" style="animation-delay:0.2s">
+    <rect x="64.5" y="104.5" width="523" height="209" rx="12" fill="#0f0f0f" stroke="#1c1c1c"/>
+    <text x="96" y="150" class="cap" fill="#c9a96e">01</text>
+    <text x="556" y="150" class="cap" fill="#5e5e5e" text-anchor="end">DAVINCI RESOLVE</text>
+    <text x="96" y="200" font-size="32" font-weight="300" letter-spacing="-0.5" fill="#ededed">Video Editing</text>
+    <text x="96" y="244" font-size="20" fill="#8c8c8c">Cutting, pacing and finishing,</text>
+    <text x="96" y="272" font-size="20" fill="#8c8c8c">from raw footage to final export.</text>
+  </g>
+  <g class="up" style="animation-delay:0.32s">
+    <rect x="612.5" y="104.5" width="523" height="209" rx="12" fill="#0f0f0f" stroke="#1c1c1c"/>
+    <text x="644" y="150" class="cap" fill="#c9a96e">02</text>
+    <text x="1104" y="150" class="cap" fill="#5e5e5e" text-anchor="end">PHOTOSHOP  ·  VECTOR</text>
+    <text x="644" y="200" font-size="32" font-weight="300" letter-spacing="-0.5" fill="#ededed">Graphic Design</text>
+    <text x="644" y="244" font-size="20" fill="#8c8c8c">Raster and vector work, from</text>
+    <text x="644" y="272" font-size="20" fill="#8c8c8c">single assets to full visual sets.</text>
+  </g>
+  <g class="up" style="animation-delay:0.44s">
+    <rect x="64.5" y="338.5" width="523" height="209" rx="12" fill="#0f0f0f" stroke="#1c1c1c"/>
+    <text x="96" y="384" class="cap" fill="#c9a96e">03</text>
+    <text x="556" y="384" class="cap" fill="#5e5e5e" text-anchor="end">UNREAL ENGINE  ·  LANDSCAPING</text>
+    <text x="96" y="434" font-size="32" font-weight="300" letter-spacing="-0.5" fill="#ededed">Game Design</text>
+    <text x="96" y="478" font-size="20" fill="#8c8c8c">Building worlds in Unreal Engine,</text>
+    <text x="96" y="506" font-size="20" fill="#8c8c8c">with a focus on landscaping.</text>
+  </g>
+  <g class="up" style="animation-delay:0.56s">
+    <rect x="612.5" y="338.5" width="523" height="209" rx="12" fill="#0f0f0f" stroke="#1c1c1c"/>
+    <text x="644" y="384" class="cap" fill="#c9a96e">04</text>
+    <text x="1104" y="384" class="cap" fill="#5e5e5e" text-anchor="end">C++  ·  PYTHON  ·  JS  ·  HTML  ·  CSS</text>
+    <text x="644" y="434" font-size="32" font-weight="300" letter-spacing="-0.5" fill="#ededed">Development</text>
+    <text x="644" y="478" font-size="20" fill="#8c8c8c">Tools, overlays and automations</text>
+    <text x="644" y="506" font-size="20" fill="#8c8c8c">built around real production needs.</text>
+  </g>
+</svg>
